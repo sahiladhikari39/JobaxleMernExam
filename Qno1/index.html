@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Landing Page</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 2rem 1rem;
+      text-align: center;
+      background: #f1f5f9;
+    }
+
+    .hero h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      background: #2563eb;
+      color: white;
+      padding: 0.7rem 1.2rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .features {
+      padding: 2rem 1rem;
+    }
+
+    .features h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .feature-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .card {
+      background: #e2e8f0;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .cta {
+      background: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #0f172a;
+      color: white;
+    }
+
+    /* TABLET */
+    @media (min-width: 768px) {
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+
+      .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* DESKTOP */
+    @media (min-width: 1024px) {
+      nav ul {
+        gap: 2rem;
+      }
+
+      .feature-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .hero {
+        padding: 4rem 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <h1>MyBrand</h1>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Build Modern Websites Easily</h2>
+    <p>Create responsive and beautiful websites using modern tools.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <h2>Our Features</h2>
+    <div class="feature-container">
+      <article class="card">
+        <h3>Fast</h3>
+        <p>Optimized for speed and performance.</p>
+      </article>
+
+      <article class="card">
+        <h3>Responsive</h3>
+        <p>Looks great on all devices.</p>
+      </article>
+
+      <article class="card">
+        <h3>Modern</h3>
+        <p>Built with latest web technologies.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to Start?</h2>
+    <p>Join us and build something amazing today.</p>
+    <button class="btn">Join Now</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 MyBrand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
